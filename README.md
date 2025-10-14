@@ -1,0 +1,2 @@
+# dictionary
+technical tems
